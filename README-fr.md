@@ -2,6 +2,8 @@
 
 > 🇬🇧 Version de référence en anglais : [README.md](./README.md)
 
+**En ligne :** <https://ariel-tchougang.github.io/quick-demo-dynamodb-visuals/?lang=fr> (GitHub Pages, la même page ; une copie locale marche aussi hors ligne).
+
 **Budget : jusqu'à 10 minutes par créneau**, en scènes de 3 à 4 minutes choisies le jour même
 dans un menu de douze, plus une page d'accueil. Conçue pour les modules 7 et 8 (Amazon DynamoDB)
 de **Developing on AWS**, à côté des démos en direct : cette page est ce qu'on montre quand le

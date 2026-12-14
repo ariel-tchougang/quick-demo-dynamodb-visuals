@@ -2,6 +2,8 @@
 
 > 🇫🇷 French version: [README-fr.md](./README-fr.md)
 
+**Online:** <https://ariel-tchougang.github.io/quick-demo-dynamodb-visuals/> (GitHub Pages, the same page; it still works offline from a copy).
+
 **Budget: up to 10 minutes per slot**, made of 3–4 minute scenes picked on the day from a menu
 of twelve, plus an overview page. Made for modules 7 and 8 (Amazon DynamoDB) of **Developing on
 AWS**, next to the live demos: this page is what you show when the point needs a picture — or
